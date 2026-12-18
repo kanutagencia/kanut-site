@@ -747,13 +747,13 @@ class Component extends DCLogic {
       ['CRIAÇÃO DE SITES E LANDING PAGES', 'Desenvolvimento de páginas modernas, responsivas e estruturadas para transformar visitantes em oportunidades comerciais.', '../assets/a2f093f7e9227bb5092e746c6d4e5f38.webp'],
       ['BRANDING E IDENTIDADE VISUAL', 'Construção de marcas fortes, posicionamento e comunicação visual estratégica.', '../assets/6f46442df5e66938619d8bca84773bf2.webp'],
       ['AUTOMAÇÃO DE ATENDIMENTO', 'Estruturação de processos de atendimento, automação de conversas e organização de oportunidades comerciais.', '../assets/762cca338b32e818419cda8ec75d9d20.webp'],
-      ['CONSULTORIA E ESTRATÉGIA DIGITAL', 'Planejamento de marketing, análise de mercado, identificação de oportunidades e direcionamento estratégico.', '../assets/dea29f4f79373451a0b065ee64b6ff70.webp']
+      ['CONSULTORIA E ESTRATÉGIA DIGITAL', 'Planejamento de marketing, análise de mercado, identificação de oportunidades e direcionamento estratégico.', '../assets/93d23e570f4e1b3166a1bf7005d7c9ed.webp']
     ];
     const svcs = raw.map(([t, d, img], k) => { const on = k === i; return { n: '0' + (k + 1), t, d, img, on,
       wa: base + encodeURIComponent('Olá! Vim pelo site da KANUT e quero saber mais sobre: ' + t.toLowerCase()),
       go: () => this.setState({ i: k, t: 0 }), bg: on ? 'rgba(255,107,53,.14)' : 'rgba(255,255,255,.04)', bd: on ? 'rgba(255,107,53,.55)' : 'rgba(255,255,255,.1)',
       nc: on ? '#FF6B35' : '#AFC1D6', prog: on ? (S.t * 100).toFixed(1) + '%' : '0%', op: on ? 1 : .45, k1: on && k === 0, k2: on && k === 1, k3: on && k === 2, k4: on && k === 3, k5: on && k === 4, k6: on && k === 5, lift: on ? 'translateY(-6px)' : 'none', sh: on ? '0 18px 36px rgba(255,107,53,.3)' : 'none', mbg: on ? 'rgba(23,27,34,.95)' : 'rgba(23,27,34,.6)', mbd: on ? 'rgba(255,107,53,.4)' : 'rgba(255,255,255,.08)', rot: on ? 'rotate(180deg)' : 'none', tog: () => this.setState(st => ({ i: st.i === k && st.mopen ? -1 : k, mopen: true, t: 0 })) }; });
-    const svb = raw.concat([raw[0]]).map(([t, d, img], k) => { const j = k % 6; return { n: '0' + (j + 1), t, d, img, wa: base + encodeURIComponent('Olá! Vim pelo site da KANUT e quero saber mais sobre: ' + t.toLowerCase()), c1: j === 0, c2: j === 1, c3: j === 2, c4: j === 3, c5: j === 4, c6: j === 5 }; });
+    const svb = raw.concat([raw[0]]).map(([t, d, img], k) => { const j = k % 6; return { n: '0' + (j + 1), t, d, img: j === 5 ? '../assets/0b1028bbee693f0f474578dbe24e1fcb.webp' : img, wa: base + encodeURIComponent('Olá! Vim pelo site da KANUT e quero saber mais sobre: ' + t.toLowerCase()), c1: j === 0, c2: j === 1, c3: j === 2, c4: j === 3, c5: j === 4, c6: j === 5 }; });
     const difs = [
       { bg: 'linear-gradient(150deg,#FF7A47,#C9400D)', sh: '0 24px 50px rgba(255,107,53,.3)', anim: 'ic-draw', t: 'Planejamento personalizado', icon: 'M9 4h6M4 9h16v11H4zM8 13h8M8 17h5' },
       { bg: 'linear-gradient(150deg,#0A5FB8,#082B4A)', sh: '0 24px 50px rgba(0,76,151,.35)', anim: 'ic-bnc', t: 'Gestão orientada por dados', icon: 'M3 3v18h18M7 15l4-4 3 3 6-6' },
