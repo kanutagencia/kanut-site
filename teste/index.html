@@ -290,6 +290,17 @@ h2{font-size:22px!important}
 }
 @media (max-width:380px){h1{font-size:25px!important}h2{font-size:20px!important}}
 @media (max-width:700px){.lift,.depcard{text-align:left!important;align-items:stretch!important;margin-left:0!important;margin-right:0!important}}
+@media (max-width:700px){
+.cligrid{grid-auto-rows:64px;align-items:stretch}
+.clichip{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;height:64px!important;min-height:0!important;max-height:64px;box-sizing:border-box;overflow:hidden;gap:8px!important;padding:0 10px!important;text-align:center}
+.clichip>*{margin:0!important}
+.clichip img{display:block!important;height:28px!important;width:auto!important;max-width:100%!important;object-fit:contain;margin:0 auto!important;align-self:center}
+.clichip span{font-size:13px!important;line-height:1.2;white-space:normal}
+.herocta+div{flex-direction:column!important;align-items:center!important;gap:12px!important;text-align:center}
+.herocta+div>div{border-right:0!important;padding-right:0!important;margin-right:0!important;align-items:center!important}
+.herocta+div>div>span:first-child{font-size:24px!important}
+}
+@media (max-width:700px){#clientes>div:first-child{justify-content:center!important;text-align:center}#clientes>div:first-child span:last-child{font-size:11px!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </helmet>
