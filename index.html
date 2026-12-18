@@ -2,7 +2,12 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1018">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="./vendor/react.production.min.js" as="script">
+<link rel="preload" href="./vendor/react-dom.production.min.js" as="script">
+<link rel="preload" href="assets/b33c7e22bc0f72feabb6c04364d6a0f3.webp" as="image" fetchpriority="high">
 <title>KANUT Marketing Estratégico · Estratégia que transforma marketing em crescimento</title>
 <meta name="description" content="A KANUT conecta tráfego pago, criatividade, tecnologia e inteligência estratégica para atrair clientes, fortalecer marcas e impulsionar negócios.">
 <meta property="og:title" content="KANUT Marketing Estratégico">
@@ -161,21 +166,181 @@ h2{font-family:'Space Grotesk',sans-serif}
 .emo svg path{stroke-dasharray:80;animation:emoD 6s ease-in-out infinite}@keyframes emoD{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:20}}
 @media (max-width:700px){.emo{opacity:.4;transform-origin:center}.i5,.i6,.i7{display:none}.i1{left:-12px!important}.i4{left:-10px!important}.i2,.i8{right:-12px!important}.i3{right:-8px!important}.sv-chips{display:none!important}.watag{display:none}.ecard b{font-size:14px!important}}
 @media (max-width:900px){.sobgrid{grid-template-columns:minmax(0,1fr)!important}}
+
+/* ===== MOBILE APP-LIKE (<=700px) ===== */
 @media (max-width:700px){
-.spot,.orb,.streak,.wave,.sweep2{display:none!important}
-.blob,.blob2{filter:blur(70px)!important;opacity:.3!important;animation:none!important}
-.hwa{display:none!important}
-.wawrap{display:none!important}
-.mbar{display:flex!important}
-footer{padding-bottom:84px}
-.herocta{width:100%}.herocta>a{flex:1 1 100%;justify-content:center;height:58px!important}
-.cligrid{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important}
-.clichip{height:60px!important;padding:0 12px!important;justify-content:center;animation:none!important}.clichip img{height:28px!important;max-width:100%}.clichip span{font-size:14px!important}
-.valwrap{gap:8px!important}.valwrap .flt{padding:10px 14px!important;font-size:15px!important;border-radius:14px!important}
-h2{word-break:normal;overflow-wrap:break-word}
-section{scroll-margin-top:70px}
-.ecard{padding:16px!important}.ecard b{font-size:13.5px!important}
+html,body{overflow-x:hidden}
+@keyframes mRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes mUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.lift:hover,.ecard:hover,.pind:hover{transform:none!important}
+.spot,.sv-chips,.blob,.blob2{display:none!important}
+.emo{transform:scale(.7);opacity:.45}.i5,.i6,.i7{display:none}
+.pchip{display:none!important}
+.hgrad{opacity:.6}
+h1{font-size:30px!important;line-height:1.08!important}
+h2{font-size:24px!important;line-height:1.15!important;letter-spacing:-.01em!important}
+p{font-size:15px!important;line-height:1.6!important}
+section{scroll-margin-top:68px}
+header>div:first-child{padding:12px 16px!important}
+header .mnav{width:42px!important;height:42px!important}
+.hwa{display:inline-flex!important;width:42px;height:42px!important;padding:0!important;font-size:0!important;justify-content:center;gap:0!important}
+.hwa svg{width:18px;height:18px}
+.mlink:active{background:rgba(255,255,255,.06)}
+/* hero */
+.hero{padding:24px 18px 36px!important;row-gap:20px!important}
+.hphoto{max-width:340px;margin:0 auto;width:100%}
+.hphoto>div:nth-child(2){transform:none!important}
+.hphoto img{border-radius:24px}
+.herocta{width:auto}.herocta>a{flex:0 0 auto!important;height:50px!important;font-size:14px!important;padding:0 20px!important;box-shadow:0 8px 20px rgba(255,107,53,.25)!important}
+.herocta>a.btn2{height:50px!important;box-shadow:none!important}
+.ctah{box-shadow:0 8px 20px rgba(255,107,53,.25)!important}
+/* clients */
+#clientes{padding:22px 0!important}
+.cligrid{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;padding:0 16px!important}
+.clichip{height:56px!important;padding:0 10px!important;justify-content:center;border-radius:14px!important}.clichip img{height:26px!important;max-width:100%}.clichip span{font-size:13px!important}
+/* numbers */
+.numgrid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+.numgrid>*{padding:16px!important;border-radius:18px!important;gap:6px!important;box-shadow:none!important}
+.numgrid>*:nth-child(3){display:none!important}
+.numgrid>* span:first-child,.numgrid>* b:first-child{font-size:24px!important;text-shadow:none!important}
+.numgrid>* *{font-size:12.5px;line-height:1.4}
+/* services */
+.svstage,.svcgrid{display:none!important}
+.svm{display:flex!important}
+/* differentials */
+.bento{gap:10px!important}
+.bento>*{display:grid!important;grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:4px;align-items:start;padding:16px!important;min-height:0!important;border-radius:18px!important;background:#171B22!important;box-shadow:none!important}
+.bento>*>*:first-child{grid-row:span 2;display:block!important}
+.bento>*>*:first-child>span:first-child{width:44px!important;height:44px!important;border-radius:13px!important}
+.bento>*>*:first-child>span:last-child{display:none!important}
+.bento>* b{font-size:15px!important;line-height:1.3}
+.bento>* b+span{font-size:13.5px!important;line-height:1.55!important}
+.bento>*>*:nth-child(n+4){display:none!important}
+/* portal: phone first */
+.pgrid{display:flex!important;flex-direction:column}
+.pdev{order:-1;padding:0 0 30px!important}
+.pph{width:min(72vw,280px)!important;min-width:0!important}
+.pph>div{border-radius:30px!important;padding:7px!important;box-shadow:0 24px 50px rgba(0,0,0,.55)!important}
+.pdev>span:last-child{font-size:11px!important}
+.pinds{gap:10px!important}.pind{padding:16px!important}
+.ptag{font-size:12px!important;padding:6px 10px!important}
+/* history */
+#sobre .sobgrid>div:first-child{padding-top:18px!important;border-radius:22px!important}
+#sobre .sobgrid>div:first-child>div:not(:last-of-type):not(.pin),#sobre .sobgrid>div:first-child>span[aria-hidden]{display:none!important}
+#sobre .sobgrid>div:first-child>div:last-child{display:none!important}
+#sobre .sobgrid>div:last-child{padding:18px!important;border-radius:20px!important;gap:12px!important}
+#sobre .sobgrid>div:last-child p{font-size:14.5px!important}
+#sobre .gtxt{color:#FF8A5C!important;-webkit-text-fill-color:#FF8A5C;background:none!important}
+#sobre>div>div:first-child>p{font-size:24px!important}#sobre .sobgrid~div p{font-size:18px!important;line-height:1.4!important}
+/* testimonials */
+.depcard{padding:20px!important;border-radius:20px!important}
+.depcard blockquote{font-size:14.5px!important}
+/* values */
+.valwrap .flt{padding:9px 13px!important;font-size:14px!important}
+/* end */
+.ekwrap{max-width:220px!important}
+.ek img{width:100%!important}
+.ecta{height:52px!important;font-size:14px!important;padding:0 20px!important;box-shadow:0 8px 20px rgba(255,107,53,.25)!important}
+.ecard{padding:14px!important;border-radius:16px!important;backdrop-filter:none!important}.ecard b{font-size:14px!important}
+.endsec>div:last-child{padding:56px 16px 40px!important}
+/* footer */
+footer>div:last-child{padding:32px 18px 22px!important;gap:22px!important}
+.efoot{grid-template-columns:1fr!important;gap:20px!important}
+/* whatsapp: discreet round button */
+.watag{display:none!important}
+.wawrap{right:16px!important;bottom:calc(16px + env(safe-area-inset-bottom))!important}
+.wafab{width:56px!important;height:56px!important;box-shadow:0 8px 20px rgba(0,0,0,.35)!important}
+.wafab svg{width:28px;height:28px}
+footer{padding-bottom:70px}
+/* glass effects lighter */
+[style*="backdrop-filter"]{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 }
+@media (max-width:380px){h1{font-size:27px!important}h2{font-size:22px!important}.numgrid>* span:first-child,.numgrid>* b:first-child{font-size:21px!important}}
+@media (max-width:700px){
+.numgrid>*>span:nth-child(2){font-size:22px!important;white-space:normal;line-height:1.05!important}
+.numgrid>*>b{font-size:13.5px!important;line-height:1.35}
+.numgrid>*>span:nth-child(4){font-size:12px!important}
+.drawx{display:none!important}
+.stepgrid{gap:10px!important}
+.stepgrid>div{display:grid!important;grid-template-columns:40px minmax(0,1fr);column-gap:14px;row-gap:4px;padding:14px;border-radius:16px;background:#171B22;border:1px solid rgba(255,255,255,.08)}
+.stepgrid>div>span:first-child{width:40px!important;height:40px!important;font-size:15px!important;box-shadow:none!important;grid-row:span 2}
+.stepgrid>div>span:nth-child(2){display:none!important}
+.stepgrid>div>b{font-size:15px!important}
+.stepgrid>div>span:last-child{font-size:13.5px!important;line-height:1.55!important}
+.pbtn-m a{height:50px!important;font-size:14px!important;padding:0 20px!important}
+}
+@media (max-width:700px){
+/* botoes: sem caixa/anel, menores e centralizados */
+.ctah::before,.ecta::before{display:none!important}
+.ctah,.ecta{animation:beatS 2.4s ease-in-out infinite!important;box-shadow:0 6px 16px rgba(255,107,53,.28)!important;border-radius:14px!important}
+@keyframes beatS{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.herocta,.ebtns,.pbtn-m,.pbtn-d{justify-content:center!important;width:100%}
+.herocta>a,.ecta,.pbtn-m a{height:46px!important;font-size:13px!important;padding:0 18px!important;letter-spacing:.03em!important}
+.herocta>a.btn2{background:none!important;border:0!important;height:auto!important;padding:4px 8px!important;text-decoration:underline;text-underline-offset:4px;font-size:13px!important;animation:none!important}
+.herocta{flex-direction:column;align-items:center}
+.svmb a,.svstage a{height:40px!important;font-size:13px!important}
+/* centralizar */
+.hero>div:not(.hphoto){align-items:center!important;text-align:center}
+.hero>div:not(.hphoto) h1,.hero>div:not(.hphoto) p{text-align:center}
+.hero>div:not(.hphoto)>div:last-child{justify-content:center}
+#inicio section>div>.rv:first-child,#inicio section>.rv:first-child,section>.rv:first-child,section>div>.rv:first-child,.ptxt,.endtxt,#sobre>div>div:first-child,#depoimentos>.rv:first-child>div:first-child{align-items:center!important;text-align:center!important;margin-left:auto;margin-right:auto}
+section h2{text-align:center}
+#depoimentos>.rv:first-child{flex-direction:column;align-items:center!important}
+.valwrap,.cligrid{justify-content:center}
+.ptxt>div{justify-content:center}
+/* tamanhos mais suaves */
+h1{font-size:28px!important}
+h2{font-size:22px!important}
+}
+@media (max-width:380px){h1{font-size:25px!important}h2{font-size:20px!important}}
+@media (max-width:700px){.lift,.depcard{text-align:left!important;align-items:stretch!important;margin-left:0!important;margin-right:0!important}}
+@media (max-width:700px){
+.cligrid{grid-auto-rows:64px;align-items:stretch}
+.clichip{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;height:64px!important;min-height:0!important;max-height:64px;box-sizing:border-box;overflow:hidden;gap:8px!important;padding:0 10px!important;text-align:center}
+.clichip>*{margin:0!important}
+.clichip img{display:block!important;height:28px!important;width:auto!important;max-width:100%!important;object-fit:contain;margin:0 auto!important;align-self:center}
+.clichip span{font-size:13px!important;line-height:1.2;white-space:normal}
+.herocta+div{flex-direction:column!important;align-items:center!important;gap:12px!important;text-align:center}
+.herocta+div>div{border-right:0!important;padding-right:0!important;margin-right:0!important;align-items:center!important}
+.herocta+div>div>span:first-child{font-size:24px!important}
+}
+@media (max-width:700px){#clientes>div:first-child{justify-content:center!important;text-align:center}#clientes>div:first-child span:last-child{font-size:11px!important}}
+@media (max-width:700px){.clichip img.sab{height:62px!important}.clichip img.ami{height:44px!important}.clichip img.mlv{height:34px!important}.clichip:last-child{grid-column:span 2}}
+.mksl,.mkph,.mkfx,.mkc,.mkci,.mktx{box-sizing:border-box}
+@media (max-width:700px){
+.svm{display:none!important}
+.svb{display:block!important;position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 20px 50px rgba(0,0,0,.4);background:#082B4A}
+.mktrack{display:flex;width:700%;animation:mkslide 36s infinite!important}
+.mksl{position:relative;width:14.28571%;flex:none;display:flex;flex-direction:column;background:linear-gradient(180deg,#0a3560,#082B4A)}
+.mkph{position:relative;aspect-ratio:16/10;background-size:cover;background-position:80% center}
+.mkph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0a3560 0%,rgba(10,53,96,0) 42%)}
+.mkfx{position:absolute;inset:0;z-index:2;pointer-events:none}
+.mkc{position:absolute;transform:scale(.8);transform-origin:top left}
+.mkci{display:flex;align-items:center;gap:10px;padding:9px 13px 9px 10px;border-radius:15px;background:rgba(255,255,255,.92);color:#171B22;box-shadow:0 16px 34px rgba(3,15,30,.45);white-space:nowrap;animation:mkfloat 5s ease-in-out infinite!important}
+.mkci b{display:flex;flex-direction:column;font-size:14px;line-height:1.15}.mkci small{font-size:10.5px;font-weight:700;color:#5B6576}
+.mkico{width:30px;height:30px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center}
+.mkico svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.mkspark{width:56px;height:24px}.mkspark path{fill:none;stroke:#FF6B35;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:mkd 4s ease-out infinite!important}
+.mkbars{display:flex;align-items:flex-end;gap:4px;height:26px}.mkbars i{width:6px;height:var(--h);border-radius:3px;background:#2F7FD1;transform-origin:bottom;animation:mkg 4s ease-out infinite!important}.mkbars i:last-child{background:#FF6B35}
+.mksw{display:flex;gap:4px}.mksw i{width:15px;height:15px;border-radius:5px;box-shadow:inset 0 0 0 1px rgba(23,27,34,.15)}
+.mkpd{width:11px;height:11px;margin:0 4px 0 6px;border-radius:50%;background:#FF6B35;animation:waPulse 1.6s infinite!important}
+.mktx{position:relative;z-index:3;display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:4px 20px 46px;text-align:left}
+.mke{font-size:10.5px;font-weight:800;letter-spacing:.16em;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#FFFFFF}
+.mke::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#FF6B35;margin-right:8px;vertical-align:1px}
+.mkt{font-family:'Space Grotesk',sans-serif;font-size:21px;font-weight:700;line-height:1.12;letter-spacing:-.01em;color:#FFFFFF}
+.mkd{font-size:14px;font-weight:500;line-height:1.55;color:rgba(255,255,255,.86)}
+.mkbtn{position:relative;height:44px;padding:0 18px;border-radius:13px;font-size:13.5px;font-weight:800;color:#FFFFFF;text-decoration:none;display:inline-flex;align-items:center;background:linear-gradient(180deg,#FF9466 0%,#FF6B35 48%,#E9521C 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 0 #B23A0E,0 12px 24px rgba(255,107,53,.35);animation:beatS 2.4s ease-in-out infinite!important}
+.mkdots{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:6px;z-index:4}
+.mkdots i{width:7px;height:7px;border-radius:999px;background:rgba(255,255,255,.4);animation:mkdot 36s infinite!important}
+.mkdots i:nth-child(2){animation-delay:-30s!important}.mkdots i:nth-child(3){animation-delay:-24s!important}.mkdots i:nth-child(4){animation-delay:-18s!important}.mkdots i:nth-child(5){animation-delay:-12s!important}.mkdots i:nth-child(6){animation-delay:-6s!important}
+}
+@keyframes mkslide{0%,14.444%{transform:translateX(0)}16.667%,31.111%{transform:translateX(-14.2857%)}33.333%,47.778%{transform:translateX(-28.5714%)}50%,64.444%{transform:translateX(-42.8571%)}66.667%,81.111%{transform:translateX(-57.1429%)}83.333%,97.778%{transform:translateX(-71.4286%)}100%{transform:translateX(-85.7143%)}}
+@keyframes mkdot{0%,15.556%{background:#fff;width:22px}16.667%,100%{background:rgba(255,255,255,.4);width:7px}}
+@keyframes mkfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes mkd{0%{stroke-dashoffset:100}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:.4}}
+@keyframes mkg{0%{transform:scaleY(.15)}40%,100%{transform:scaleY(1)}}
+@media (min-width:701px){.numgrid>*:first-child>span:nth-child(2){font-size:clamp(28px,2.9vw,42px)!important;white-space:nowrap}}
+@media (max-width:700px){#inicio section div.rv.lift,#inicio section .bento>div.rv,#inicio section .stepgrid>div.rv,html body section div.rv.lift,html body section .bento>div.rv,html body section .stepgrid>div.rv{text-align:left!important;align-items:stretch!important;margin-left:0!important;margin-right:0!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </helmet>
@@ -228,11 +393,12 @@ section{scroll-margin-top:70px}
 </div>
 </div>
 <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
-<nav class="menu-open" aria-label="Menu" style="display: flex; flex-direction: column; padding: 8px 24px 24px; gap: 4px; font-size: 18px; font-weight: 700">
-<sc-for list="{{links}}" as="l" hint-placeholder-count="7"><a href="{{l.href}}" onClick="{{closeMenu}}" style="padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); color: #FFFFFF; text-decoration: none">{{l.t}}</a></sc-for>
+<nav class="menu-open" aria-label="Menu" style="display: flex; flex-direction: column; margin: 0 16px 16px; padding: 8px; gap: 2px; font-size: 17px; font-weight: 700; border-radius: 20px; background: rgba(23,27,34,.96); border: 1px solid rgba(255,255,255,.1); box-shadow: 0 24px 50px rgba(0,0,0,.5)">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="5"><a class="mlink" href="{{l.href}}" onClick="{{closeMenu}}" style="display: flex; align-items: center; justify-content: space-between; padding: 14px 14px; border-radius: 14px; color: #FFFFFF; text-decoration: none">{{l.t}}<span aria-hidden="true" style="color: #8FA3B9">›</span></a></sc-for>
+<div style="display: flex; gap: 8px; padding: 8px 6px 4px"><a href="https://portal-kanut.netlify.app/" onClick="{{closeMenu}}" style="flex: 1; height: 46px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); color: #FFFFFF; font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; text-decoration: none">Área do cliente</a><a href="{{wa}}" target="_blank" rel="noopener" onClick="{{closeMenu}}" style="flex: 1; height: 46px; border-radius: 12px; background: #FF6B35; color: #FFFFFF; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; text-decoration: none">Fale conosco</a></div>
 </nav>
 </sc-if>
-<div aria-hidden="true" style="position: absolute; left: 0; bottom: -1px; height: 3px; width: {{scrollP}}; background: linear-gradient(90deg, #FF6B35, #FFB59A, #4F9BE8); box-shadow: 0 0 12px rgba(255,107,53,.7)"></div>
+<div aria-hidden="true" style="position: absolute; left: 0; bottom: -1px; height: 3px; width: calc(var(--sp, 0) * 100%); background: linear-gradient(90deg, #FF6B35, #FFB59A, #4F9BE8); box-shadow: 0 0 12px rgba(255,107,53,.7)"></div>
 </header>
 
 <section aria-label="Apresentação da KANUT" style="position: relative; overflow: hidden">
@@ -253,14 +419,14 @@ section{scroll-margin-top:70px}
 <div class="slab" aria-hidden="true" style="position: absolute; right: 2%; top: 6%; width: 22%; height: 78%; border-radius: 40px; background: linear-gradient(160deg, rgba(255,107,53,.85), rgba(217,72,15,.25)); transform: skewX(-20deg); opacity: .9"></div>
 <div class="slab2" aria-hidden="true" style="position: absolute; left: 4%; top: 22%; width: 12%; height: 56%; border-radius: 30px; background: linear-gradient(160deg, rgba(0,76,151,.9), rgba(8,43,74,.2)); transform: skewX(-20deg)"></div>
 </div>
-<div style="position: relative; z-index: 2; width: 100%; transform: {{par2}}; transition: transform .25s ease-out"><img class="pin" src="assets/b33c7e22bc0f72feabb6c04364d6a0f3.webp" alt="Luiz Wellington e Julia França, sócios-fundadores da KANUT" style="position: relative; z-index: 2; order: 9; width: 100%; height: clamp(340px, 50vw, 700px); object-fit: contain; object-position: center bottom; display: block; filter: drop-shadow(0 30px 50px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(79,155,232,.3)); mask-image: linear-gradient(180deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent)"></div>
+<div style="position: relative; z-index: 2; width: 100%; transform: {{par2}}; transition: transform .25s ease-out"><img fetchpriority="high" decoding="async" class="pin" src="assets/b33c7e22bc0f72feabb6c04364d6a0f3.webp" alt="Luiz Wellington e Julia França, sócios-fundadores da KANUT" style="position: relative; z-index: 2; order: 9; width: 100%; height: clamp(340px, 50vw, 700px); object-fit: contain; object-position: center bottom; display: block; filter: drop-shadow(0 30px 50px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(79,155,232,.3)); mask-image: linear-gradient(180deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent)"></div>
 
 <div aria-hidden="true" style="position: absolute; left: 10%; right: 10%; bottom: -10px; height: 40px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.6), rgba(0,0,0,0))"></div>
 <div class="up" style="position: absolute; z-index: 3; left: 4%; bottom: 9%; padding: 12px 16px; border-radius: 14px; background: rgba(11,16,24,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.16); display: flex; flex-direction: column; gap: 2px; animation-delay: 1.6s"><b style="font-size: 14px">Luiz Wellington &amp; Julia França</b><span style="font-size: 12px; color: #FFB59A; font-family: 'Space Grotesk', sans-serif; letter-spacing: .12em">SÓCIOS-FUNDADORES</span></div>
 </div>
 <div style="grid-area: cta; min-width: 0; display: flex; flex-direction: column; gap: 26px; align-items: flex-start; align-self: start">
 <div class="up herocta" style="display: flex; flex-wrap: wrap; gap: 14px; animation-delay: 1.3s">
-<a class="ctah" href="{{wa}}" style="height: 66px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .05em; display: inline-flex; align-items: center; justify-content: center; gap: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.18), 0 7px 0 #9E340C, 0 24px 50px rgba(255,107,53,.5)"><span class="sh" aria-hidden="true"></span>QUERO CRESCER COM A KANUT <span style="width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.22); display: inline-flex; align-items: center; justify-content: center">→</span></a>
+<a class="ctah" href="{{wa}}" style="height: 66px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .05em; display: inline-flex; align-items: center; justify-content: center; gap: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), inset 0 -3px 0 rgba(0,0,0,.18), 0 7px 0 #9E340C, 0 24px 50px rgba(255,107,53,.5)"><span class="sh" aria-hidden="true"></span>FALAR COM UM ESTRATEGISTA</a>
 <a class="btn2" href="#sobre" style="height: 66px; padding: 0 22px; border-radius: 16px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.05); color: #FFFFFF; font-size: 15px; font-weight: 800; letter-spacing: .04em; display: inline-flex; align-items: center; justify-content: center; text-decoration: none">CONHEÇA NOSSA HISTÓRIA</a>
 </div>
 <div class="up" style="display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid rgba(255,255,255,.12); padding-top: 22px; animation-delay: 1.5s">
@@ -273,8 +439,8 @@ section{scroll-margin-top:70px}
 
 <section id="clientes" aria-label="Empresas que confiam na KANUT" style="scroll-margin-top: 90px; position: relative; border-top: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.02); padding: 30px 0; overflow: hidden">
 <div style="max-width: 1240px; margin: 0 auto 18px; padding: 0 24px; display: flex; align-items: center; gap: 12px"><span class="ic-spin" aria-hidden="true" style="display: inline-flex; color: #FF6B35"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.6L21 9l-5.4 4.1L17.6 20 12 16l-5.6 4 2-6.9L3 9l6.8-.4z"></path></svg></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .22em; color: #AFC1D6">EMPRESAS QUE CONFIAM NA KANUT</span></div>
-<div class="cligrid" style="max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px">
-<sc-for list="{{clients}}" as="c" hint-placeholder-count="4"><span class="lift bob clichip" style="animation-delay: {{c.dl}}; display: inline-flex; align-items: center; gap: 14px; height: 74px; box-sizing: border-box; padding: 0 30px; border-radius: 20px; border: 1px solid rgba(255,255,255,.14); background: {{c.chip}}; white-space: nowrap"><sc-if value="{{c.isLogo}}" hint-placeholder-val="{{ false }}"><img src="{{c.logo}}" alt="{{c.t}}" style="height: 38px; width: auto; display: block"><sc-if value="{{c.withText}}" hint-placeholder-val="{{ false }}"><span style="font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: .02em; color: #FFFFFF">{{c.t}}</span></sc-if></sc-if><sc-if value="{{c.noLogo}}" hint-placeholder-val="{{ true }}"><span class="ic-pop" aria-hidden="true" style="width: 34px; height: 34px; border-radius: 50%; background: {{c.bg}}; display: inline-flex; align-items: center; justify-content: center; animation-delay: {{c.dl}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="font-family: {{c.f}}; font-size: 26px; font-weight: {{c.w}}; letter-spacing: {{c.ls}}; font-style: {{c.st}}; color: #FFFFFF">{{c.t}}</span></sc-if></span></sc-for>
+<div class="cligrid" style="max-width: 1280px; margin: 0 auto; padding: 0 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+<sc-for list="{{clients}}" as="c" hint-placeholder-count="4"><span class="lift bob clichip" style="animation-delay: {{c.dl}}; display: inline-flex; align-items: center; gap: 14px; height: 74px; box-sizing: border-box; padding: {{c.pad}}; border-radius: 20px; border: 1px solid rgba(255,255,255,.14); background: {{c.chip}}; overflow: hidden; white-space: nowrap"><sc-if value="{{c.isLogo}}" hint-placeholder-val="{{ false }}"><img loading="lazy" decoding="async" class="{{c.cls}}" src="{{c.logo}}" alt="{{c.t}}" style="height: {{c.ih}}; width: auto; display: block"><sc-if value="{{c.withText}}" hint-placeholder-val="{{ false }}"><span style="font-family: 'Manrope', sans-serif; font-size: 17px; font-weight: 700; letter-spacing: .02em; color: #FFFFFF">{{c.t}}</span></sc-if></sc-if><sc-if value="{{c.noLogo}}" hint-placeholder-val="{{ true }}"><span class="ic-pop" aria-hidden="true" style="width: 34px; height: 34px; border-radius: 50%; background: {{c.bg}}; display: inline-flex; align-items: center; justify-content: center; animation-delay: {{c.dl}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="font-family: {{c.f}}; font-size: 26px; font-weight: {{c.w}}; letter-spacing: {{c.ls}}; font-style: {{c.st}}; color: #FFFFFF">{{c.t}}</span></sc-if></span></sc-for>
 </div>
 </section>
 
@@ -282,8 +448,8 @@ section{scroll-margin-top:70px}
 <div class="spinslow" aria-hidden="true" style="position: absolute; right: -180px; top: -180px; width: 520px; height: 520px; border-radius: 50%; border: 1px dashed rgba(255,107,53,.3)"></div>
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 100px) 24px; display: flex; flex-direction: column; gap: 40px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .2em; color: #FF8A5C">KANUT EM NÚMEROS</span><h2 style="margin: 0; font-size: clamp(28px, 3.8vw, 48px); line-height: 1.08; font-weight: 700; letter-spacing: -.02em; max-width: 820px">EXPERIÊNCIA QUE SE TRANSFORMA EM RESULTADOS.</h2></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px">
-<div class="rv lift" style="position: relative; overflow: hidden; border-radius: 26px; padding: 34px 30px; background: linear-gradient(160deg, rgba(255,255,255,.1), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.16); display: flex; flex-direction: column; gap: 10px; box-shadow: 0 30px 60px rgba(0,0,0,.3)"><span aria-hidden="true" style="position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: #FF6B35"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(44px, 5vw, 64px); font-weight: 700; color: #FF6B35; letter-spacing: -.03em; line-height: 1">+R$ {{mi}} MI</span><b style="font-size: 18px">Gerenciados em tráfego pago.</b><span style="font-size: 14px; color: #C9D7E6; line-height: 1.5">Volume acumulado de mídia gerenciada.</span></div>
+<div class="numgrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px">
+<div class="rv lift" style="position: relative; overflow: hidden; border-radius: 26px; padding: 34px 30px; background: linear-gradient(160deg, rgba(255,255,255,.1), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.16); display: flex; flex-direction: column; gap: 10px; box-shadow: 0 30px 60px rgba(0,0,0,.3)"><span aria-hidden="true" style="position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: #FF6B35"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(44px, 5vw, 64px); font-weight: 700; color: #FF6B35; letter-spacing: -.03em; line-height: 1">+R$ {{mi}} MILHÕES</span><b style="font-size: 18px">Gerenciados em tráfego pago.</b><span style="font-size: 14px; color: #C9D7E6; line-height: 1.5">Volume acumulado de mídia gerenciada.</span></div>
 <div class="rv lift" style="position: relative; overflow: hidden; border-radius: 26px; padding: 34px 30px; background: linear-gradient(160deg, rgba(255,255,255,.1), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.16); display: flex; flex-direction: column; gap: 10px; box-shadow: 0 30px 60px rgba(0,0,0,.3)"><span aria-hidden="true" style="position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: #FF6B35"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(44px, 5vw, 64px); font-weight: 700; color: #FF6B35; letter-spacing: -.03em; line-height: 1">+{{anos}} ANOS</span><b style="font-size: 18px">De experiência profissional no mercado.</b><span style="font-size: 14px; color: #C9D7E6; line-height: 1.5">Experiência informada pela equipe.</span></div>
 <div class="rv lift" style="position: relative; overflow: hidden; border-radius: 26px; padding: 34px 30px; background: linear-gradient(160deg, rgba(255,255,255,.1), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.16); display: flex; flex-direction: column; gap: 10px; box-shadow: 0 30px 60px rgba(0,0,0,.3)"><span aria-hidden="true" style="position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: #FF6B35"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 2.8vw, 38px); font-weight: 700; color: #FF6B35; letter-spacing: -.02em; line-height: 1.1">ESTRATÉGIA + PERFORMANCE</span><b style="font-size: 18px">Marketing orientado por dados e crescimento.</b></div>
 </div>
@@ -298,11 +464,11 @@ section{scroll-margin-top:70px}
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9D7E6">Da atração de clientes ao fortalecimento da sua marca, desenvolvemos estratégias integradas para impulsionar seu negócio.</p>
 </div>
 <div onMouseEnter="{{pause}}" onMouseLeave="{{resume}}" style="display: flex; flex-direction: column; gap: 18px">
-<div onMouseMove="{{svcMove}}" onMouseLeave="{{svcLeave}}" style="transform: {{svcTilt}}; transition: transform .35s ease-out; position: relative; border-radius: 36px; overflow: hidden; min-height: clamp(520px, 52vw, 640px); border: 1px solid rgba(255,255,255,.16); box-shadow: 0 60px 120px rgba(0,0,0,.55), 0 0 90px rgba(255,107,53,.12); background: #0A0F16">
+<div class="svstage" onMouseMove="{{svcMove}}" onMouseLeave="{{svcLeave}}" style="transform: {{svcTilt}}; transition: transform .35s ease-out; position: relative; border-radius: 36px; overflow: hidden; min-height: clamp(520px, 52vw, 640px); border: 1px solid rgba(255,255,255,.16); box-shadow: 0 60px 120px rgba(0,0,0,.55), 0 0 90px rgba(255,107,53,.12); background: #0A0F16">
 <sc-for list="{{svcs}}" as="s" hint-placeholder-count="1">
 <sc-if value="{{s.on}}" hint-placeholder-val="{{ true }}">
 <div style="position: absolute; inset: 0">
-<img class="kb" src="{{s.img}}" alt="" style="position: absolute; right: 0; top: 0; width: 72%; height: 100%; object-fit: cover">
+<img loading="lazy" decoding="async" class="kb" src="{{s.img}}" alt="" style="position: absolute; right: 0; top: 0; width: 72%; height: 100%; object-fit: cover">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, #0A0F16 26%, rgba(10,15,22,.85) 44%, rgba(10,15,22,.1) 75%), linear-gradient(0deg, rgba(10,15,22,.9), rgba(10,15,22,0) 40%)"></div>
 
 <div class="sv-chips" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"><sc-if value="{{s.k1}}" hint-placeholder-val="{{ false }}"><div class="up fl" style="position: absolute; z-index: 3; top: 14%; left: 50%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span class="sv-live" style="width: 10px; height: 10px; border-radius: 50%; background: #25D366; flex: none"></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Campanha</small><b style="font-size: 14px">Ativa agora</b></span><svg class="sv-spark" width="70" height="30" viewBox="0 0 70 30" fill="none" stroke="#FF6B35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="100" d="M2 26 L14 20 L24 22 L36 13 L48 15 L68 3"></path></svg></div><div class="up d2 fl2" style="position: absolute; z-index: 3; top: 68%; left: 62%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(11,16,24,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.18); color: #FFFFFF; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span style="display: flex; align-items: flex-end; gap: 3px; height: 28px"><i class="ic-bar" style="display: block; width: 6px; height: 40%; border-radius: 2px; background: #4F9BE8; animation-delay: 0s"></i><i class="ic-bar" style="display: block; width: 6px; height: 65%; border-radius: 2px; background: #4F9BE8; animation-delay: 0.2s"></i><i class="ic-bar" style="display: block; width: 6px; height: 50%; border-radius: 2px; background: #4F9BE8; animation-delay: 0.4s"></i><i class="ic-bar" style="display: block; width: 6px; height: 100%; border-radius: 2px; background: #FF6B35; animation-delay: 0.6s"></i></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Meta Ads · Google Ads</small><b style="font-size: 14px">Otimização contínua</b></span></div></sc-if><sc-if value="{{s.k2}}" hint-placeholder-val="{{ false }}"><div class="up fl" style="position: absolute; z-index: 3; top: 12%; left: 48%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span class="" style="width: 34px; height: 34px; border-radius: 11px; background: #25A56A; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path class="sv-check" pathLength="100" d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Calendário editorial</small><b style="font-size: 14px">Post agendado</b></span></div><div class="up d2 fl2" style="position: absolute; z-index: 3; top: 70%; left: 56%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span style="display: inline-flex; gap: 4px; padding: 8px 10px; border-radius: 12px; background: #EEF2F6"><i class="sv-dot" style="display: block; width: 6px; height: 6px; border-radius: 50%; background: #5B6576; animation-delay: 0s"></i><i class="sv-dot" style="display: block; width: 6px; height: 6px; border-radius: 50%; background: #5B6576; animation-delay: 0.2s"></i><i class="sv-dot" style="display: block; width: 6px; height: 6px; border-radius: 50%; background: #5B6576; animation-delay: 0.4s"></i></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Comunidade</small><b style="font-size: 14px">Novos comentários</b></span></div></sc-if><sc-if value="{{s.k3}}" hint-placeholder-val="{{ false }}"><div class="up fl" style="position: absolute; z-index: 3; top: 12%; left: 50%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><svg width="34" height="34" viewBox="0 0 40 40" style="flex: none"><circle cx="20" cy="20" r="15" fill="none" stroke="#E3E9F0" stroke-width="5"></circle><circle class="sv-ring" cx="20" cy="20" r="15" fill="none" stroke="#FF6B35" stroke-width="5" stroke-linecap="round" pathLength="100" transform="rotate(-90 20 20)"></circle></svg><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Página</small><b style="font-size: 14px">Publicando</b></span></div><div class="up d2 fl2" style="position: absolute; z-index: 3; top: 70%; left: 60%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(11,16,24,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.18); color: #FFFFFF; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span class="sv-live" style="width: 10px; height: 10px; border-radius: 50%; background: #25D366; flex: none"></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Formulário do site</small><b style="font-size: 14px">Novo contato</b></span></div></sc-if><sc-if value="{{s.k4}}" hint-placeholder-val="{{ false }}"><div class="up fl" style="position: absolute; z-index: 3; top: 12%; left: 52%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span style="display: flex; gap: 5px"><i class="sv-sw" style="display: block; width: 18px; height: 18px; border-radius: 6px; background: #004C97; animation-delay: 0s; box-shadow: 0 2px 6px rgba(0,0,0,.2)"></i><i class="sv-sw" style="display: block; width: 18px; height: 18px; border-radius: 6px; background: #082B4A; animation-delay: 0.15s; box-shadow: 0 2px 6px rgba(0,0,0,.2)"></i><i class="sv-sw" style="display: block; width: 18px; height: 18px; border-radius: 6px; background: #FF6B35; animation-delay: 0.3s; box-shadow: 0 2px 6px rgba(0,0,0,.2)"></i><i class="sv-sw" style="display: block; width: 18px; height: 18px; border-radius: 6px; background: #FFFFFF; animation-delay: 0.45s; box-shadow: 0 2px 6px rgba(0,0,0,.2)"></i></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Paleta</small><b style="font-size: 14px">Identidade visual</b></span></div><div class="up d2 fl2" style="position: absolute; z-index: 3; top: 70%; left: 58%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(11,16,24,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.18); color: #FFFFFF; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><svg class="sv-spark" width="70" height="30" viewBox="0 0 70 30" fill="none" stroke="#FFB59A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="100" d="M2 26 L14 20 L24 22 L36 13 L48 15 L68 3"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Marca</small><b style="font-size: 14px">Posicionamento</b></span></div></sc-if><sc-if value="{{s.k5}}" hint-placeholder-val="{{ false }}"><div class="sv-seq" style="position: absolute; z-index: 3; top: 10%; left: 50%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap; animation-delay: 0s"><span class="" style="width: 34px; height: 34px; border-radius: 11px; background: #25D366; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.5A8 8 0 1 1 20 12z"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">WhatsApp</small><b style="font-size: 14px">Nova mensagem</b></span></div><div class="sv-seq" style="position: absolute; z-index: 3; top: 40%; left: 58%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap; animation-delay: 1s"><span class="" style="width: 34px; height: 34px; border-radius: 11px; background: #004C97; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Resposta automática</small><b style="font-size: 14px">Lead qualificado</b></span></div><div class="sv-seq" style="position: absolute; z-index: 3; top: 70%; left: 50%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap; animation-delay: 2s"><span class="" style="width: 34px; height: 34px; border-radius: 11px; background: #FF6B35; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h16v13H4zM4 10.5h16M8.5 4v4M15.5 4v4"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Agenda</small><b style="font-size: 14px">Horário confirmado</b></span></div></sc-if><sc-if value="{{s.k6}}" hint-placeholder-val="{{ false }}"><div class="up fl" style="position: absolute; z-index: 3; top: 12%; left: 50%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(255,255,255,.92); color: #171B22; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span class="ic-pls" style="width: 34px; height: 34px; border-radius: 11px; background: #004C97; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Etapa 1</small><b style="font-size: 14px">Diagnóstico</b></span></div><div class="up d2 fl2" style="position: absolute; z-index: 3; top: 68%; left: 58%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 18px; background: rgba(11,16,24,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.18); color: #FFFFFF; box-shadow: 0 24px 48px rgba(0,0,0,.45); white-space: nowrap"><span style="display: flex; align-items: flex-end; gap: 3px; height: 28px"><i class="ic-bar" style="display: block; width: 6px; height: 40%; border-radius: 2px; background: #4F9BE8; animation-delay: 0s"></i><i class="ic-bar" style="display: block; width: 6px; height: 65%; border-radius: 2px; background: #4F9BE8; animation-delay: 0.2s"></i><i class="ic-bar" style="display: block; width: 6px; height: 50%; border-radius: 2px; background: #4F9BE8; animation-delay: 0.4s"></i><i class="ic-bar" style="display: block; width: 6px; height: 100%; border-radius: 2px; background: #FF6B35; animation-delay: 0.6s"></i></span><span style="display: flex; flex-direction: column; line-height: 1.25"><small style="font-size: 11px; opacity: .65; font-weight: 600">Etapa 2</small><b style="font-size: 14px">Plano estratégico</b></span></div></sc-if>
@@ -312,7 +478,7 @@ section{scroll-margin-top:70px}
 <span class="up" style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px; background: rgba(255,107,53,.16); border: 1px solid rgba(255,107,53,.5); color: #FFD3C2; font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .16em">SERVIÇO {{s.n}} / 06</span>
 <b class="up d1" style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 52px); line-height: 1.04; letter-spacing: -.02em">{{s.t}}</b>
 <span class="up d2" style="font-size: 18px; line-height: 1.65; color: #DDE5EE">{{s.d}}</span>
-<a class="ctah up d3" href="{{s.wa}}" target="_blank" rel="noopener" style="height: 58px; padding: 0 26px; border-radius: 16px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 15px; font-weight: 800; letter-spacing: .05em; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 6px 0 #9E340C, 0 20px 40px rgba(255,107,53,.4)"><span class="sh" aria-hidden="true"></span>QUERO ESTE SERVIÇO →</a>
+<a class="ctah up d3" href="{{s.wa}}" target="_blank" rel="noopener" style="height: 58px; padding: 0 26px; border-radius: 16px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 15px; font-weight: 800; letter-spacing: .05em; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 6px 0 #9E340C, 0 20px 40px rgba(255,107,53,.4)"><span class="sh" aria-hidden="true"></span>SOLICITAR PROPOSTA</a>
 </div>
 </div>
 </sc-if>
@@ -322,11 +488,32 @@ section{scroll-margin-top:70px}
 <div class="svcgrid" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px">
 <sc-for list="{{svcs}}" as="s" hint-placeholder-count="6">
 <button type="button" onClick="{{s.go}}" aria-pressed="{{s.on}}" class="svcthumb" style="position: relative; overflow: hidden; height: 128px; border-radius: 20px; border: 2px solid {{s.bd}}; padding: 0; cursor: pointer; background: #0A0F16; color: #FFFFFF; text-align: left; font-family: inherit; box-shadow: {{s.sh}}; transform: {{s.lift}}; transition: transform .35s, border-color .35s, box-shadow .35s">
-<img src="{{s.img}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{s.op}}; transition: opacity .35s, transform .6s">
+<img loading="lazy" decoding="async" src="{{s.img}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{s.op}}; transition: opacity .35s, transform .6s">
 <span style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10,15,22,.95), rgba(10,15,22,.2))"></span>
 <span style="position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 13px; font-weight: 700; color: {{s.nc}}">{{s.n}}</span><span style="font-size: 12px; font-weight: 800; line-height: 1.25">{{s.t}}</span></span>
 </button>
 </sc-for>
+</div>
+<section class="svb" aria-label="Serviços KANUT" style="display: none">
+<div class="mktrack"><sc-for list="{{svb}}" as="b" hint-placeholder-count="7"><div class="mksl">
+<div class="mkph" style="background-image: url({{b.img}})"><div class="mkfx" aria-hidden="true"><sc-if value="{{b.c1}}" hint-placeholder-val="{{ false }}"><div class="mkc" style="left:6%;top:8%"><div class="mkci"><b><small>Campanha</small>Ativa agora</b><svg class="mkspark" viewBox="0 0 64 28"><path d="M2 24 L14 18 L24 20 L36 11 L48 13 L62 3" pathLength="100"></path></svg></div></div></sc-if><sc-if value="{{b.c2}}" hint-placeholder-val="{{ false }}"><div class="mkc" style="left:6%;top:8%"><div class="mkci"><span class="mkico" style="background:#1FAE5B"><svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.5 3.5 7.5-8"></path></svg></span><b><small>Calendário editorial</small>Post agendado</b></div></div></sc-if><sc-if value="{{b.c3}}" hint-placeholder-val="{{ false }}"><div class="mkc" style="left:6%;top:8%"><div class="mkci"><span class="mkpd"></span><b><small>Página</small>Publicada</b></div></div></sc-if><sc-if value="{{b.c4}}" hint-placeholder-val="{{ false }}"><div class="mkc" style="left:6%;top:8%"><div class="mkci"><b><small>Paleta</small>KANUT</b><span class="mksw"><i style="background:#004C97"></i><i style="background:#082B4A"></i><i style="background:#FF6B35"></i><i style="background:#FFFFFF"></i></span></div></div></sc-if><sc-if value="{{b.c5}}" hint-placeholder-val="{{ false }}"><div class="mkc" style="left:6%;top:8%"><div class="mkci"><span class="mkico" style="background:#1FAE5B"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.5A8 8 0 1 1 20 12z"></path></svg></span><b><small>Nova mensagem</small>Respondida</b></div></div></sc-if><sc-if value="{{b.c6}}" hint-placeholder-val="{{ false }}"><div class="mkc" style="left:6%;top:8%"><div class="mkci"><b><small>Plano</small>Estratégico</b><span class="mkbars"><i style="--h:30%"></i><i style="--h:48%"></i><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:90%"></i></span></div></div></sc-if></div></div>
+<div class="mktx"><span class="mke">SERVIÇO {{b.n}}</span><span class="mkt">{{b.t}}</span><span class="mkd">{{b.d}}</span><a class="mkbtn" href="{{b.wa}}" target="_blank" rel="noopener">Solicitar proposta</a></div>
+</div></sc-for></div>
+<div class="mkdots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+<div class="svm" style="display: none; flex-direction: column; gap: 10px">
+<sc-for list="{{svcs}}" as="s" hint-placeholder-count="6"><div class="svmi" style="border-radius: 18px; background: {{s.mbg}}; border: 1px solid {{s.mbd}}; overflow: hidden; transition: background .3s, border-color .3s">
+<button type="button" onClick="{{s.tog}}" aria-expanded="{{s.on}}" style="width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: none; border: 0; color: #FFFFFF; text-align: left; font: inherit; cursor: pointer; min-height: 64px">
+<img loading="lazy" decoding="async" src="{{s.img}}" alt="" style="flex: none; width: 48px; height: 48px; border-radius: 12px; object-fit: cover; display: block">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .14em; color: {{s.nc}}">{{s.n}}</span><b style="font-size: 14px; line-height: 1.25; letter-spacing: .01em">{{s.t}}</b></span>
+<span aria-hidden="true" style="flex: none; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.06); display: inline-flex; align-items: center; justify-content: center; transform: {{s.rot}}; transition: transform .3s; color: #AFC1D6">⌄</span>
+</button>
+<sc-if value="{{s.on}}" hint-placeholder-val="{{ false }}"><div class="svmb" style="padding: 0 14px 16px; display: flex; flex-direction: column; gap: 12px">
+<img loading="lazy" decoding="async" src="{{s.img}}" alt="" style="width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 14px; display: block">
+<span style="font-size: 14px; line-height: 1.6; color: #C9D7E6">{{s.d}}</span>
+<a href="{{s.wa}}" target="_blank" rel="noopener" style="align-self: flex-start; height: 44px; padding: 0 18px; border-radius: 12px; background: #FF6B35; color: #FFFFFF; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 8px; text-decoration: none">Solicitar proposta</a>
+</div></sc-if>
+</div></sc-for>
 </div>
 </div>
 </section>
@@ -385,21 +572,21 @@ section{scroll-margin-top:70px}
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <sc-for list="{{portal}}" as="p" hint-placeholder-count="7"><span class="ptag" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px; border-radius: 999px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); font-size: 13px; font-weight: 700; color: #E6EDF5"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF8A5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{p.ic}}"></path></svg>{{p.t}}</span></sc-for>
 </div>
-<div class="pbtn-d" style="margin-top: 8px"><a class="ctah " href="https://portal-kanut.netlify.app/" style="height: 64px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 7px 0 #9E340C, 0 24px 50px rgba(255,107,53,.45)"><span class="sh" aria-hidden="true"></span>QUERO CONHECER O PORTAL <span style="width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.22); display: inline-flex; align-items: center; justify-content: center">→</span></a></div>
+<div class="pbtn-d" style="margin-top: 8px"><a class="ctah " href="https://portal-kanut.netlify.app/" style="height: 64px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 7px 0 #9E340C, 0 24px 50px rgba(255,107,53,.45)"><span class="sh" aria-hidden="true"></span>CONHECER O PORTAL</a></div>
 </div>
 <div class="pdev" aria-label="Telas reais do Portal KANUT" style="position: relative; padding: 50px 0 70px">
 <div class="pglow" aria-hidden="true" style="position: absolute; left: 10%; right: 0; top: 0; bottom: 10%; border-radius: 50%; background: radial-gradient(closest-side, rgba(14,91,170,.85), rgba(0,76,151,.35) 55%, transparent); filter: blur(30px)"></div>
 <div class="plap" style="position: relative; width: 100%">
 <div style="position: relative; border-radius: 20px 20px 8px 8px; background: linear-gradient(180deg, #2A323E, #161B23); border: 1px solid rgba(255,255,255,.22); padding: 14px 14px 16px; box-shadow: 0 70px 120px rgba(0,0,0,.65), 0 0 0 1px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.18)">
 <div style="display: flex; gap: 6px; padding: 0 4px 10px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #FF6B35"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #AFC1D6"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #5B6576"></span></div>
-<div style="position: relative; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 10"><img src="assets/09be91ec0f7c8da59fd5724aa0b9d1ab.webp" alt="Visão geral do Portal KANUT no computador: investimento, alcance, mensagens, crescimento e gráficos" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"><span class="pscan" aria-hidden="true" style="position: absolute; inset: 0"></span><span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(125deg, rgba(255,255,255,.12), transparent 35%)"></span></div>
+<div style="position: relative; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 10"><img loading="lazy" decoding="async" src="assets/09be91ec0f7c8da59fd5724aa0b9d1ab.webp" alt="Visão geral do Portal KANUT no computador: investimento, alcance, mensagens, crescimento e gráficos" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"><span class="pscan" aria-hidden="true" style="position: absolute; inset: 0"></span><span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(125deg, rgba(255,255,255,.12), transparent 35%)"></span></div>
 </div>
 <div style="width: 106%; margin-left: -3%; height: 18px; border-radius: 0 0 22px 22px; background: linear-gradient(180deg, #3A4350, #12171F); box-shadow: 0 30px 40px rgba(0,0,0,.55)"></div>
 <div aria-hidden="true" style="width: 70%; margin: 10px auto 0; height: 24px; border-radius: 50%; background: radial-gradient(closest-side, rgba(79,155,232,.35), transparent)"></div>
 </div>
 <div class="pph" style="position: absolute; right: -2%; bottom: 0; width: 31%; min-width: 150px; z-index: 2">
 <div style="border-radius: 34px; background: linear-gradient(160deg, #2A323E, #0B0F15); border: 2px solid rgba(255,255,255,.3); padding: 9px; box-shadow: 0 50px 90px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.25)">
-<div style="position: relative; border-radius: 26px; overflow: hidden; aspect-ratio: 390 / 844"><img src="assets/01a886988e1f7401e4521ff5f9aaea4d.webp" alt="Versão mobile do Portal KANUT com indicadores principais, resumo e navegação" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"><span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.16), transparent 40%)"></span></div>
+<div style="position: relative; border-radius: 26px; overflow: hidden; aspect-ratio: 390 / 844"><img loading="lazy" decoding="async" src="assets/01a886988e1f7401e4521ff5f9aaea4d.webp" alt="Versão mobile do Portal KANUT com indicadores principais, resumo e navegação" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"><span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.16), transparent 40%)"></span></div>
 </div>
 </div>
 <div class="pchip" aria-hidden="true" style="position: absolute; left: -4%; top: 12%; z-index: 3; display: flex; align-items: flex-end; gap: 4px; padding: 12px 14px; border-radius: 16px; background: rgba(11,16,24,.78); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 20px 40px rgba(0,0,0,.45)"><span style="display: flex; flex-direction: column; gap: 4px; margin-right: 10px"><span style="font-size: 10px; letter-spacing: .14em; color: #9FB4CB; font-family: 'Space Grotesk', sans-serif">EVOLUÇÃO</span><b style="font-size: 13px; color: #FFFFFF">dos resultados</b></span><span class="pbar" style="height: 14px; animation-delay: 0s"></span><span class="pbar" style="height: 22px; animation-delay: .15s"></span><span class="pbar" style="height: 18px; animation-delay: .3s"></span><span class="pbar" style="height: 30px; animation-delay: .45s"></span><span class="pbar pbaro" style="height: 38px; animation-delay: .6s"></span></div>
@@ -407,7 +594,7 @@ section{scroll-margin-top:70px}
 </div>
 </div>
 <div class="pinds" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div class="pind" style="animation-range: entry 0% cover 25%; display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 22px; background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.13); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px)"><span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(160deg, #0E5BAA, #004C97); border: 1px solid rgba(156,200,242,.35); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,76,151,.45)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"></path></svg></span><span style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #FF8A5C">01</span><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; letter-spacing: .02em; color: #FFFFFF">ACOMPANHAMENTO CENTRALIZADO</b><span style="font-size: 14px; line-height: 1.55; color: #B9C8D8">Principais indicadores reunidos em um único ambiente.</span></span></div><div class="pind" style="animation-range: entry 6% cover 31%; display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 22px; background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.13); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px)"><span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(160deg, #0E5BAA, #004C97); border: 1px solid rgba(156,200,242,.35); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,76,151,.45)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"></path></svg></span><span style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #FF8A5C">02</span><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; letter-spacing: .02em; color: #FFFFFF">ACESSO INDIVIDUAL</b><span style="font-size: 14px; line-height: 1.55; color: #B9C8D8">Cada empresa visualiza somente os próprios dados, conforme as permissões configuradas.</span></span></div><div class="pind" style="animation-range: entry 12% cover 37%; display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 22px; background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.13); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px)"><span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(160deg, #0E5BAA, #004C97); border: 1px solid rgba(156,200,242,.35); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,76,151,.45)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM11 18h2"></path></svg></span><span style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #FF8A5C">03</span><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; letter-spacing: .02em; color: #FFFFFF">EXPERIÊNCIA MOBILE</b><span style="font-size: 14px; line-height: 1.55; color: #B9C8D8">Acompanhe os resultados pelo celular ou computador.</span></span></div></div>
-<div class="pbtn-m" style="display: none; justify-content: center"><a class="ctah " href="https://portal-kanut.netlify.app/" style="height: 64px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 7px 0 #9E340C, 0 24px 50px rgba(255,107,53,.45)"><span class="sh" aria-hidden="true"></span>QUERO CONHECER O PORTAL <span style="width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.22); display: inline-flex; align-items: center; justify-content: center">→</span></a></div>
+<div class="pbtn-m" style="display: none; justify-content: center"><a class="ctah " href="https://portal-kanut.netlify.app/" style="height: 64px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 12px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 7px 0 #9E340C, 0 24px 50px rgba(255,107,53,.45)"><span class="sh" aria-hidden="true"></span>CONHECER O PORTAL</a></div>
 </div>
 </section>
 
@@ -419,7 +606,7 @@ section{scroll-margin-top:70px}
 </div>
 <div style="position: relative">
 <div class="drawx" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 34px; height: 2px; background: linear-gradient(90deg, #FF6B35, #4F9BE8)"></div>
-<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
+<div class="stepgrid" style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
 <sc-for list="{{steps}}" as="p" hint-placeholder-count="4">
 <div class="rv" style="display: flex; flex-direction: column; gap: 14px">
 <span style="position: relative; width: 68px; height: 68px; border-radius: 50%; background: #0B1018; border: 2px solid #FF6B35; display: inline-flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #FF6B35; box-shadow: 0 0 0 8px #0B1018"><span class="orbit" aria-hidden="true" style="position: absolute; inset: -10px; border-radius: 50%; border: 2px dashed rgba(255,107,53,.45)"></span><span class="ic-pop" style="animation-delay: {{p.dl}}">{{p.n}}</span></span>
@@ -449,7 +636,7 @@ section{scroll-margin-top:70px}
 <div class="slab" aria-hidden="true" style="position: absolute; right: 6%; top: 10%; width: 12%; height: 70%; border-radius: 40px; background: linear-gradient(160deg, rgba(255,107,53,.9), rgba(217,72,15,.2)); transform: skewX(-20deg)"></div>
 <div class="slab2" aria-hidden="true" style="position: absolute; left: 6%; top: 18%; width: 8%; height: 56%; border-radius: 30px; background: linear-gradient(160deg, rgba(79,155,232,.85), rgba(8,43,74,.2)); transform: skewX(-20deg)"></div>
 <span aria-hidden="true" style="position: absolute; left: 4%; top: 7%; font-family: 'Space Grotesk', sans-serif; font-size: clamp(60px, 11vw, 150px); font-weight: 700; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.12); letter-spacing: .06em">KANUT</span>
-<img class="pin" src="assets/527d3f17c7cbc4142a428f36377b046f.webp" alt="Equipe KANUT Marketing Estratégico" style="position: relative; z-index: 2; display: block; width: 100%; max-width: 980px; height: auto; margin: 0 auto; filter: drop-shadow(0 30px 40px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(79,155,232,.25)); mask-image: linear-gradient(180deg, #000 88%, transparent); -webkit-mask-image: linear-gradient(180deg, #000 88%, transparent)">
+<img loading="lazy" decoding="async" class="pin" src="assets/527d3f17c7cbc4142a428f36377b046f.webp" alt="Equipe KANUT Marketing Estratégico" style="position: relative; z-index: 2; display: block; width: 100%; max-width: 980px; height: auto; margin: 0 auto; filter: drop-shadow(0 30px 40px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(79,155,232,.25)); mask-image: linear-gradient(180deg, #000 88%, transparent); -webkit-mask-image: linear-gradient(180deg, #000 88%, transparent)">
 <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 24%; z-index: 2; background: linear-gradient(180deg, rgba(5,12,22,0), rgba(5,12,22,.92))"></div>
 <div style="position: absolute; z-index: 3; left: clamp(18px, 3vw, 36px); right: clamp(18px, 3vw, 36px); bottom: clamp(18px, 3vw, 30px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
 <span class="fl" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 16px; background: rgba(11,16,24,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.18); color: #FFFFFF; font-weight: 800; font-size: 15px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #FF6B35; display: inline-block"></span>Time KANUT</span>
@@ -466,7 +653,7 @@ section{scroll-margin-top:70px}
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
-<sc-for list="{{princ}}" as="p" hint-placeholder-count="3"><div class="rv lift gb" style="position: relative; border-radius: 22px; padding: 26px; background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.12); display: flex; flex-direction: column; gap: 10px; box-shadow: 0 24px 50px rgba(0,0,0,.35)"><span style="width: 44px; height: 4px; border-radius: 4px; background: {{p.c}}; box-shadow: 0 0 16px {{p.c}}"></span><b style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; letter-spacing: .06em; color: #FFFFFF">{{p.t}}</b><span style="font-size: 15px; line-height: 1.6; color: #B9C8D8">{{p.d}}</span></div></sc-for>
+<sc-for list="{{princ}}" as="p" hint-placeholder-count="3"><div class="rv lift" style="position: relative; overflow: hidden; border-radius: 22px; padding: 26px; background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.12); display: flex; flex-direction: column; gap: 10px; box-shadow: 0 24px 50px rgba(0,0,0,.35)"><span style="width: 44px; height: 4px; border-radius: 4px; background: {{p.c}}; box-shadow: 0 0 16px {{p.c}}"></span><b style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; letter-spacing: .06em; color: #FFFFFF">{{p.t}}</b><span style="font-size: 15px; line-height: 1.6; color: #B9C8D8">{{p.d}}</span></div></sc-for>
 </div>
 <div class="rv" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 34px; border-radius: 26px; background: linear-gradient(120deg, #082B4A, #004C97 60%, #0E5BAA); color: #FFFFFF; border: 1px solid rgba(156,200,242,.25); box-shadow: 0 30px 60px rgba(0,0,0,.45), 0 0 60px rgba(0,76,151,.3)">
 <p style="margin: 0; flex: 1 1 420px; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.4; font-weight: 800">“Crescer é uma estratégia. Construir com princípios é o nosso compromisso.”</p>
@@ -489,7 +676,7 @@ section{scroll-margin-top:70px}
 </div>
 </div>
 <div onMouseEnter="{{depHold}}" onMouseLeave="{{depGo}}" style="overflow: hidden; padding: 12px 4px 18px; margin: -12px -4px -18px">
-<div class="deptrack" style="display: flex; gap: 20px; transition: transform .7s cubic-bezier(.7,0,.2,1); transform: {{depX}}">
+<div class="deptrack" onTouchStart="{{depTs}}" onTouchEnd="{{depTe}}" style="display: flex; gap: 20px; transition: transform .7s cubic-bezier(.7,0,.2,1); transform: {{depX}}">
 <sc-for list="{{deps}}" as="d" hint-placeholder-count="4">
 <figure class="depcard rv lift" style="margin: 0; flex: 0 0 auto; position: relative; border-radius: 26px; background: linear-gradient(160deg, rgba(30,38,50,.82), rgba(17,22,30,.72)); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid {{d.bd}}; padding: 28px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box; box-shadow: 0 30px 60px rgba(0,0,0,.35)">
 <span aria-hidden="true" style="position: absolute; left: 28px; right: 28px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: linear-gradient(90deg, #FF6B35, rgba(255,107,53,0))"></span>
@@ -533,7 +720,7 @@ section{scroll-margin-top:70px}
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 5.4vw, 72px); line-height: 1; font-weight: 700; letter-spacing: -.035em; color: #FFFFFF"><sc-for list="{{endWords}}" as="w" hint-placeholder-count="7"><span class="ewd" style="display: inline-block; margin-right: .22em; color: {{w.c}}; animation-range: entry {{w.a}} cover {{w.b}}">{{w.t}}</span></sc-for></h2>
 <p class="erv" style="margin: 0; max-width: 560px; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.65; color: #C9D7E6">Grandes resultados começam com decisões inteligentes. Vamos entender seu negócio e construir uma estratégia para impulsionar seu crescimento.</p>
 <div class="erv ebtns" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 6px">
-<a class="ecta" href="{{waEnd}}" target="_blank" rel="noopener" style="position: relative; overflow: hidden; height: 66px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .05em; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 7px 0 #9E340C, 0 26px 60px rgba(255,107,53,.45)"><span class="esh" aria-hidden="true"></span>QUERO CRESCER COM A KANUT <span class="earr2" style="width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.22); display: inline-flex; align-items: center; justify-content: center">→</span></a>
+<a class="ecta" href="{{waEnd}}" target="_blank" rel="noopener" style="position: relative; overflow: hidden; height: 66px; padding: 0 30px; border-radius: 18px; background: linear-gradient(180deg,#FF7A47,#E2501A 55%,#C9400D); color: #FFFFFF; font-size: 17px; font-weight: 800; letter-spacing: .05em; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 7px 0 #9E340C, 0 26px 60px rgba(255,107,53,.45)"><span class="esh" aria-hidden="true"></span>FALAR COM UM ESTRATEGISTA</a>
 <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; color: #9FB4CB"><span class="edot" style="width: 8px; height: 8px; border-radius: 50%; background: #25D366; display: inline-block"></span>Atendimento direto pelo WhatsApp</span>
 </div>
 </div>
@@ -544,7 +731,7 @@ section{scroll-margin-top:70px}
 <span class="eorb" style="position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: #FF6B35; box-shadow: 0 0 20px 4px rgba(255,107,53,.8)"></span>
 <span class="eorb2" style="position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px; border-radius: 50%; background: #9CC8F2; box-shadow: 0 0 16px 3px rgba(156,200,242,.8)"></span>
 <div class="ek" style="position: absolute; inset: 8% 0 10%; display: flex; align-items: center; justify-content: center">
-<img src="assets/b1054d0a4ac786f0732ad01253a6a4a6.webp" alt="" style="width: 118%; max-width: none; height: auto; display: block; mask-image: radial-gradient(52% 58% at 54% 50%, #000 58%, transparent 100%); -webkit-mask-image: radial-gradient(52% 58% at 54% 50%, #000 58%, transparent 100%); filter: drop-shadow(0 40px 50px rgba(0,0,0,.5)) saturate(1.08) contrast(1.05)">
+<img loading="lazy" decoding="async" src="assets/b1054d0a4ac786f0732ad01253a6a4a6.webp" alt="" style="width: 118%; max-width: none; height: auto; display: block; mask-image: radial-gradient(52% 58% at 54% 50%, #000 58%, transparent 100%); -webkit-mask-image: radial-gradient(52% 58% at 54% 50%, #000 58%, transparent 100%); filter: drop-shadow(0 40px 50px rgba(0,0,0,.5)) saturate(1.08) contrast(1.05)">
 <span class="eshine" style="position: absolute; inset: 0; mask-image: radial-gradient(45% 52% at 54% 46%, #000 50%, transparent); -webkit-mask-image: radial-gradient(45% 52% at 54% 46%, #000 50%, transparent)"></span>
 </div>
 <div style="position: absolute; left: 18%; right: 18%; bottom: 4%; height: 26px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.6), transparent)"></div>
@@ -578,10 +765,9 @@ section{scroll-margin-top:70px}
 </div>
 </footer>
 
-<a class="mbar" href="{{wa}}" target="_blank" rel="noopener" aria-label="Falar com a KANUT no WhatsApp" style="display: none; position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 40; height: 56px; border-radius: 16px; background: linear-gradient(180deg,#2EE071,#1DB954); color: #FFFFFF; font-size: 16px; font-weight: 800; letter-spacing: .02em; align-items: center; justify-content: center; gap: 10px; text-decoration: none; box-shadow: 0 14px 30px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.15) inset"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.5A8 8 0 1 1 20 12z"></path></svg>Falar com a KANUT no WhatsApp</a>
 <div class="wawrap" style="position: fixed; right: 18px; bottom: 18px; z-index: 30; display: flex; align-items: center; gap: 10px; pointer-events: none">
 <span class="watag" aria-hidden="true" style="padding: 10px 14px; border-radius: 14px; background: #FFFFFF; color: #171B22; font-size: 14px; font-weight: 800; box-shadow: 0 10px 24px rgba(0,0,0,.3); white-space: nowrap">Fale com a KANUT</span>
-<a class="wafab" href="{{wa}}" target="_blank" rel="noopener" aria-label="Conversar com a KANUT no WhatsApp" style="pointer-events: auto; width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,0,0,.3)"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.43 9.43 0 0 1-4.8-1.31l-.35-.21-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.03c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.44 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.04.67C5.77.67.67 5.77.67 12.04c0 2 .52 3.96 1.52 5.68L.57 23.33l5.74-1.5a11.35 11.35 0 0 0 5.73 1.46h.01c6.26 0 11.36-5.1 11.36-11.37 0-3.04-1.18-5.89-3.33-8.04z"></path></svg></a>
+<a class="wafab" href="{{waFab}}" target="_blank" rel="noopener" aria-label="Conversar com a KANUT no WhatsApp" style="pointer-events: auto; width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,0,0,.3)"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.43 9.43 0 0 1-4.8-1.31l-.35-.21-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.03c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.44 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.04.67C5.77.67.67 5.77.67 12.04c0 2 .52 3.96 1.52 5.68L.57 23.33l5.74-1.5a11.35 11.35 0 0 0 5.73 1.46h.01c6.26 0 11.36-5.1 11.36-11.37 0-3.04-1.18-5.89-3.33-8.04z"></path></svg></a>
 </div>
 </div>
 </x-dc>
@@ -589,24 +775,24 @@ section{scroll-margin-top:70px}
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { tx: 0, ty: 0, di: 0, cat: 'Todos', i: 0, t: 0, hold: false, open: false, c: 0, h: 0, mx: 0, my: 0, cx: -999, cy: -999, sp: 0 }; }
   componentDidMount() {
-    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)'); this.mm = window.matchMedia('(max-width: 700px)');
     this.apply = () => {
       clearInterval(this.tm); clearInterval(this.dm);
-      if (this.mq.matches) { this.setState({ t: 0, c: 1 }); return; }
+      if (this.mq.matches || this.mm.matches) { this.setState({ t: 0, c: 1 }); return; }
       this.dm = setInterval(() => this.setState(s => s.dhold ? null : { di: (s.di + 1) % 4 }), 6000);
-      this.tm = setInterval(() => this.setState(s => { if (s.hold) return null; const t = s.t + 1 / 70; return t >= 1 ? { t: 0, i: (s.i + 1) % 6 } : { t }; }), 100);
+      this.tm = setInterval(() => this.setState(s => { if (s.hold) return null; const t = s.t + 1 / 28; return t >= 1 ? { t: 0, i: (s.i + 1) % 6 } : { t }; }), 250);
     };
     this.apply();
-    this.onScroll = () => { if (this.sr) return; this.sr = requestAnimationFrame(() => { this.sr = 0; const d = document.documentElement, max = Math.max(1, d.scrollHeight - window.innerHeight); this.setState({ sp: Math.min(1, (window.scrollY || d.scrollTop) / max) }); }); };
+    this.onScroll = () => { if (this.sr) return; this.sr = requestAnimationFrame(() => { this.sr = 0; const d = document.documentElement, max = Math.max(1, d.scrollHeight - window.innerHeight); d.style.setProperty('--sp', Math.min(1, (window.scrollY || d.scrollTop) / max).toFixed(4)); }); };
     window.addEventListener('scroll', this.onScroll, { passive: true });
     if (this.mq.matches) this.setState({ h: 1 }); else { const t0 = Date.now() + 1500; this.hc = setInterval(() => { const h = Math.max(0, Math.min(1, (Date.now() - t0) / 1800)); this.setState({ h }); if (h >= 1) clearInterval(this.hc); }, 40); }
-    this.mq.addEventListener('change', this.apply);
+    this.mq.addEventListener('change', this.apply); this.mm.addEventListener('change', this.apply);
     setTimeout(() => { if (!this.counted && !this.io) this.count(); }, 4000);
   }
   componentWillUnmount() { clearInterval(this.dm); window.removeEventListener('scroll', this.onScroll); clearInterval(this.hc); clearInterval(this.tm); clearInterval(this.cnt); if (this.io) this.io.disconnect(); if (this.mq) this.mq.removeEventListener('change', this.apply); }
   count() {
     if (this.counted) return; this.counted = true;
-    if (this.mq && this.mq.matches) { this.setState({ c: 1 }); return; }
+    if ((this.mq && this.mq.matches) || (this.mm && this.mm.matches)) { this.setState({ c: 1 }); return; }
     const t0 = Date.now();
     this.cnt = setInterval(() => { const c = Math.min(1, (Date.now() - t0) / 1800); this.setState({ c }); if (c >= 1) clearInterval(this.cnt); }, 40);
   }
@@ -626,7 +812,8 @@ class Component extends DCLogic {
     const svcs = raw.map(([t, d, img], k) => { const on = k === i; return { n: '0' + (k + 1), t, d, img, on,
       wa: base + encodeURIComponent('Olá! Vim pelo site da KANUT e quero saber mais sobre: ' + t.toLowerCase()),
       go: () => this.setState({ i: k, t: 0 }), bg: on ? 'rgba(255,107,53,.14)' : 'rgba(255,255,255,.04)', bd: on ? 'rgba(255,107,53,.55)' : 'rgba(255,255,255,.1)',
-      nc: on ? '#FF6B35' : '#AFC1D6', prog: on ? (S.t * 100).toFixed(1) + '%' : '0%', op: on ? 1 : .45, k1: on && k === 0, k2: on && k === 1, k3: on && k === 2, k4: on && k === 3, k5: on && k === 4, k6: on && k === 5, lift: on ? 'translateY(-6px)' : 'none', sh: on ? '0 18px 36px rgba(255,107,53,.3)' : 'none' }; });
+      nc: on ? '#FF6B35' : '#AFC1D6', prog: on ? (S.t * 100).toFixed(1) + '%' : '0%', op: on ? 1 : .45, k1: on && k === 0, k2: on && k === 1, k3: on && k === 2, k4: on && k === 3, k5: on && k === 4, k6: on && k === 5, lift: on ? 'translateY(-6px)' : 'none', sh: on ? '0 18px 36px rgba(255,107,53,.3)' : 'none', mbg: on ? 'rgba(23,27,34,.95)' : 'rgba(23,27,34,.6)', mbd: on ? 'rgba(255,107,53,.4)' : 'rgba(255,255,255,.08)', rot: on ? 'rotate(180deg)' : 'none', tog: () => this.setState(st => ({ i: st.i === k && st.mopen ? -1 : k, mopen: true, t: 0 })) }; });
+    const svb = raw.concat([raw[0]]).map(([t, d, img], k) => { const j = k % 6; return { n: '0' + (j + 1), t, d, img, wa: base + encodeURIComponent('Olá! Vim pelo site da KANUT e quero saber mais sobre: ' + t.toLowerCase()), c1: j === 0, c2: j === 1, c3: j === 2, c4: j === 3, c5: j === 4, c6: j === 5 }; });
     const difs = [
       { bg: 'linear-gradient(150deg,#FF7A47,#C9400D)', sh: '0 24px 50px rgba(255,107,53,.3)', anim: 'ic-draw', t: 'Planejamento personalizado', icon: 'M9 4h6M4 9h16v11H4zM8 13h8M8 17h5' },
       { bg: 'linear-gradient(150deg,#0A5FB8,#082B4A)', sh: '0 24px 50px rgba(0,76,151,.35)', anim: 'ic-bnc', t: 'Gestão orientada por dados', icon: 'M3 3v18h18M7 15l4-4 3 3 6-6' },
@@ -642,7 +829,7 @@ class Component extends DCLogic {
       { anim: 'ic-spin', dl: '1.8s', icon: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z', n: '04', t: 'OTIMIZAÇÃO', d: 'Acompanhamos os indicadores, identificamos oportunidades e aprimoramos as estratégias.' }
     ];
     const vals = ['Transparência', 'Comprometimento', 'Responsabilidade', 'Inovação', 'Ética', 'Excelência', 'Relacionamento'].map((t, k) => ({ t, dl: (k * 0.4).toFixed(1) + 's', bg: k % 3 === 0 ? 'rgba(255,107,53,.14)' : k % 3 === 1 ? 'rgba(0,76,151,.3)' : 'rgba(255,255,255,.05)' }));
-    const links = [['Início', '#inicio'], ['Serviços', '#servicos'], ['Portal', '#portal'], ['Sobre nós', '#sobre'], ['Clientes', '#clientes'], ['Contato', '#contato'], ['Área do cliente', 'https://portal-kanut.netlify.app/']].map(([t, href]) => ({ t, href }));
+    const links = [['Início', '#inicio'], ['Serviços', '#servicos'], ['Portal KANUT', '#portal'], ['Sobre nós', '#sobre'], ['Contato', '#contato']].map(([t, href]) => ({ t, href }));
     const setStats = el => {
       if (!el || this.io) return;
       if (!('IntersectionObserver' in window)) { this.count(); return; }
@@ -655,13 +842,16 @@ class Component extends DCLogic {
       endWords: endW.map((t, k) => ({ t, c: /^(ESTRATÉGIA|NÍVEL)/.test(t) ? '#FF6B35' : '#FFFFFF', a: (k * 4) + '%', b: (22 + k * 4) + '%' })),
       words: 'ESTRATÉGIA, CRIATIVIDADE E TECNOLOGIA PARA FAZER NEGÓCIOS CRESCEREM.'.split(' ').map((t, k) => ({ t, c: /^(ESTRATÉGIA|CRESCEREM)/.test(t) ? '#FF6B35' : '#FFFFFF', dl: (0.25 + k * 0.08).toFixed(2) + 's' })),
       dots: [[8,22,3],[18,70,2],[34,12,2],[46,88,3],[58,30,2],[66,8,3],[74,64,2],[86,20,3],[92,80,2],[52,52,2]].map(([x, y, z], k) => ({ x: x + '%', y: y + '%', s: z + 'px', c: k % 3 ? '#9CC8F2' : '#FF8A5C', dl: (k * 0.6).toFixed(1) + 's' })),
-      hmi: S.h >= 1 || !S.h ? 17 : Math.round(17 * (1 - Math.pow(1 - S.h, 3))), hanos: S.h >= 1 || !S.h ? 12 : Math.round(12 * (1 - Math.pow(1 - S.h, 3))),
+      hmi: S.h >= 1 || !S.h ? 18 : Math.round(18 * (1 - Math.pow(1 - S.h, 3))), hanos: S.h >= 1 || !S.h ? 12 : Math.round(12 * (1 - Math.pow(1 - S.h, 3))),
       clients: [
-        { t: 'Fast Escova', logo: 'assets/d868e5b0897a4f5bb181e21d38e2181e.png', f: "'Space Grotesk', sans-serif", w: 700, ls: '-.01em', st: 'italic', bg: '#FF6B35' },
-        { t: 'Fast Spa', logo: 'assets/383c20cee05ef75c73b2758ca8f01718.png', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#2BB3A8' },
-        { t: 'Stylebar', logo: 'assets/cd55bae4cb9b40d0f7cec88bc70bbf93.png', f: "'Manrope', sans-serif", w: 800, ls: '.06em', st: 'normal', bg: '#004C97' },
-        { t: 'Nova Era Porto', logo: 'assets/7364b8ccbdbf617d1c81cc5152e5d7b2.png', withText: true, chipBg: '#24649B', f: "'Manrope', sans-serif", w: 600, ls: '.02em', st: 'normal', bg: '#25A56A' }
-      ].map((c, k) => ({ ...c, isLogo: !!c.logo, noLogo: !c.logo, withText: !!c.withText, chip: c.chipBg || (c.logo ? '#FFFFFF' : 'linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02))'), dl: (k * 0.5).toFixed(1) + 's' })),
+        { t: 'Fast Escova', logo: 'assets/d868e5b0897a4f5bb181e21d38e2181e.webp', f: "'Space Grotesk', sans-serif", w: 700, ls: '-.01em', st: 'italic', bg: '#FF6B35' },
+        { t: 'Fast Spa', logo: 'assets/383c20cee05ef75c73b2758ca8f01718.webp', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#2BB3A8' },
+        { t: 'Stylebar', logo: 'assets/cd55bae4cb9b40d0f7cec88bc70bbf93.webp', f: "'Manrope', sans-serif", w: 800, ls: '.06em', st: 'normal', bg: '#004C97' },
+        { t: 'Nova Era Porto', logo: 'assets/7364b8ccbdbf617d1c81cc5152e5d7b2.webp', withText: true, chipBg: '#24649B', f: "'Manrope', sans-serif", w: 600, ls: '.02em', st: 'normal', bg: '#25A56A' },
+        { t: 'Sabriina e Cariina · Pequenas Americanas', logo: 'assets/b4183d837b7a4ca392ec1412b89262db.webp', chipBg: '#FE6CA6', ih: '68px', pad: '0 4px', cls: 'sab', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#FE6CA6' },
+        { t: 'American Import Auto Services', logo: 'assets/4759e975f35af223a6aa5e8a32099e40.webp', chipBg: '#0E1424', ih: '56px', pad: '0 10px', cls: 'ami', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#C8102E' },
+        { t: 'Mercado Livre', logo: 'assets/a2574adc955720238bf87eff838d6bf5.webp', chipBg: '#FFE600', ih: '42px', pad: '0 12px', cls: 'mlv', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#FFE600' }
+      ].map((c, k) => ({ ...c, isLogo: !!c.logo, noLogo: !c.logo, withText: !!c.withText, ih: c.ih || '30px', pad: c.pad || '0 16px', cls: c.cls || '', chip: c.chipBg || (c.logo ? '#FFFFFF' : 'linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02))'), dl: (k * 0.5).toFixed(1) + 's' })),
       band: [0, 1].flatMap(() => ['TRÁFEGO PAGO', 'SOCIAL MEDIA', 'SITES E LANDING PAGES', 'BRANDING', 'AUTOMAÇÃO', 'CONSULTORIA']),
       onMove: e => { if (this.mq && this.mq.matches) return; const x = e.clientX, y = e.clientY; if (this.mr) return; this.mr = requestAnimationFrame(() => { this.mr = 0; this.setState({ cx: x, cy: y, mx: x / window.innerWidth * 2 - 1, my: y / window.innerHeight * 2 - 1 }); }); },
       sx: S.cx + 'px', sy: S.cy + 'px', scrollP: (S.sp * 100).toFixed(1) + '%',
@@ -679,7 +869,7 @@ class Component extends DCLogic {
         const deps = deps0.map((d, k) => ({ ...d, bd: k === di ? 'rgba(255,107,53,.55)' : 'rgba(255,255,255,.12)' }));
         return {
           deps, depX: 'translateX(calc(' + (-di) + ' * (var(--dw) + var(--dg))))',
-          depPrev: () => this.setState(s => ({ di: (s.di - 1 + n) % n })), depNext: () => this.setState(s => ({ di: (s.di + 1) % n })), depHold: () => this.setState({ dhold: true }), depGo: () => this.setState({ dhold: false }),
+          depTs: e => { this.tx0 = e.touches && e.touches[0] ? e.touches[0].clientX : null; }, depTe: e => { const x = e.changedTouches && e.changedTouches[0] ? e.changedTouches[0].clientX : null; if (this.tx0 == null || x == null) return; const d = x - this.tx0; if (Math.abs(d) > 40) this.setState(s => ({ di: (s.di + (d < 0 ? 1 : -1) + n) % n, dhold: true })); this.tx0 = null; }, depPrev: () => this.setState(s => ({ di: (s.di - 1 + n) % n })), depNext: () => this.setState(s => ({ di: (s.di + 1) % n })), depHold: () => this.setState({ dhold: true }), depGo: () => this.setState({ dhold: false }),
           depDots: deps.map((d, k) => ({ l: 'Depoimento ' + (k + 1), go: () => this.setState({ di: k }), w: k === di ? '32px' : '10px', c: k === di ? '#FF6B35' : 'rgba(255,255,255,.3)' })),
           cats: Object.keys(labels).map(t => ({ t, go: () => this.setState({ cat: t, di: 0 }), on: S.cat === t, bg: S.cat === t ? '#FF6B35' : 'rgba(255,255,255,.05)', bd: S.cat === t ? '#FF6B35' : 'rgba(255,255,255,.18)' }))
         };
@@ -689,8 +879,8 @@ class Component extends DCLogic {
       svcMove: e => { if (this.mq && this.mq.matches) return; const r = e.currentTarget.getBoundingClientRect(); this.setState({ tx: (e.clientX - r.left) / r.width * 2 - 1, ty: (e.clientY - r.top) / r.height * 2 - 1, hold: true }); },
       svcLeave: () => this.setState({ tx: 0, ty: 0, hold: false }),
       princ: [{ t: 'INTEGRIDADE', d: 'Transparência, ética e respeito em cada relacionamento.', c: '#4F9BE8' }, { t: 'ESTRATÉGIA', d: 'Inteligência e planejamento por trás de cada decisão.', c: '#FF6B35' }, { t: 'COMPROMISSO', d: 'Responsabilidade e dedicação em cada projeto.', c: '#9CC8F2' }],
-      wa, svcs, difs, steps, vals, links, setStats,
-      mi: this.counted || S.c ? Math.round(17 * e) : 17, anos: this.counted || S.c ? Math.round(12 * e) : 12,
+      svb, wa, waFab: base + encodeURIComponent('Olá! Conheci a KANUT pelo site e gostaria de conhecer os serviços.'), svcs, difs, steps, vals, links, setStats,
+      mi: this.counted || S.c ? Math.round(18 * e) : 18, anos: this.counted || S.c ? Math.round(12 * e) : 12,
       portal: [{t: 'Investimento em anúncios', ic: 'M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'}, {t: 'Alcance e impressões', ic: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z'}, {t: 'Mensagens iniciadas', ic: 'M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.5A8 8 0 1 1 20 12z'}, {t: 'Crescimento no Instagram', ic: 'M3 17l6-6 4 4 8-8M14 7h7v7'}, {t: 'Desempenho das campanhas', ic: 'M4 20V10M10 20V4M16 20v-8M22 20H2'}, {t: 'Relatórios', ic: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h6'}, {t: 'KANUT INSIGHTS', ic: 'M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z'}],
       pause: () => this.setState({ hold: true }), resume: () => this.setState({ hold: false }),
       menuOpen: S.open, menuIcon: S.open ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
