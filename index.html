@@ -663,37 +663,7 @@ h2{font-size:22px!important}
 </section>
 
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 24px; color: #FFFFFF; font-family: 'Manrope', system-ui, sans-serif">
-<section id="depoimentos" style="display: flex; flex-direction: column; gap: 32px; padding: clamp(72px, 10vw, 120px) 0 40px">
-<div class="rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .2em; color: #FF8A5C">O QUE NOSSOS CLIENTES DIZEM SOBRE A KANUT</span>
-<h2 style="margin: 0; font-size: clamp(28px, 3.8vw, 48px); line-height: 1.08; font-weight: 700; letter-spacing: -.02em">RESULTADOS QUE <span class="gtxt">CONSTROEM CONFIANÇA.</span></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9D7E6">Mais do que estratégias, construímos parcerias. Conheça a experiência de quem confia no trabalho da KANUT.</p>
-</div>
-<div class="depnav" style="display: flex; gap: 10px">
-<button type="button" aria-label="Depoimento anterior" onClick="{{depPrev}}" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.06); color: #FFFFFF; font-size: 20px; font-weight: 800; cursor: pointer; font-family: inherit">←</button>
-<button type="button" aria-label="Próximo depoimento" onClick="{{depNext}}" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid #FF6B35; background: #FF6B35; color: #FFFFFF; font-size: 20px; font-weight: 800; cursor: pointer; font-family: inherit">→</button>
-</div>
-</div>
-<div onMouseEnter="{{depHold}}" onMouseLeave="{{depGo}}" style="overflow: hidden; padding: 12px 4px 18px; margin: -12px -4px -18px">
-<div class="deptrack" onTouchStart="{{depTs}}" onTouchEnd="{{depTe}}" style="display: flex; gap: 20px; transition: transform .7s cubic-bezier(.7,0,.2,1); transform: {{depX}}">
-<sc-for list="{{deps}}" as="d" hint-placeholder-count="4">
-<figure class="depcard rv lift" style="margin: 0; flex: 0 0 auto; position: relative; border-radius: 26px; background: linear-gradient(160deg, rgba(30,38,50,.82), rgba(17,22,30,.72)); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid {{d.bd}}; padding: 28px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box; box-shadow: 0 30px 60px rgba(0,0,0,.35)">
-<span aria-hidden="true" style="position: absolute; left: 28px; right: 28px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: linear-gradient(90deg, #FF6B35, rgba(255,107,53,0))"></span>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><svg class="ic-pls" aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="#FF6B35"><path d="M9.5 6C6.5 7.2 5 9.6 5 13v5h6v-6H8c0-1.8.9-3.1 2.6-3.9zM19.5 6c-3 1.2-4.5 3.6-4.5 7v5h6v-6h-3c0-1.8.9-3.1 2.6-3.9z"></path></svg><span style="padding: 6px 10px; border-radius: 999px; border: 1px dashed rgba(255,181,154,.6); color: #FFD3C2; font-size: 10px; font-weight: 800; letter-spacing: .08em; text-align: center">EXEMPLO DEMONSTRATIVO</span></div>
-<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: rgba(255,107,53,.14); color: #FFB59A; font-family: 'Space Grotesk', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .12em">{{d.svc}}</span>
-<blockquote style="margin: 0; font-size: 16px; line-height: 1.65; color: #FFFFFF; font-weight: 500; flex: 1">“{{d.txt}}”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.1)">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: rgba(255,107,53,.16); border: 2px solid #FF6B35; flex: none; font-size: 10px; color: #FFD3C2; display: flex; align-items: center; justify-content: center; text-align: center">Foto</span>
-<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><b style="font-size: 15px">[Nome do cliente]</b><span style="font-size: 13px; color: #AFC1D6">[Empresa] · [Segmento]</span><span style="font-size: 12px; color: #8FA3B9">Avaliação: a confirmar</span></span>
-</figcaption>
-</figure>
-</sc-for>
-</div>
-</div>
-<div class="depnav" style="display: flex; justify-content: center; gap: 8px"><sc-for list="{{depDots}}" as="o" hint-placeholder-count="4"><button type="button" aria-label="{{o.l}}" onClick="{{o.go}}" style="width: {{o.w}}; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; background: {{o.c}}; transition: width .3s"></button></sc-for></div>
-<p style="margin: 0; text-align: center; font-size: 13px; color: #8FA3B9">Textos de exemplo para o layout. Serão substituídos por relatos autorizados de clientes reais.</p>
-</section>
+
 
 <section style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 60px 0 clamp(72px, 10vw, 110px)">
 <div class="rv" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
@@ -779,7 +749,6 @@ class Component extends DCLogic {
     this.apply = () => {
       clearInterval(this.tm); clearInterval(this.dm);
       if (this.mq.matches || this.mm.matches) { this.setState({ t: 0, c: 1 }); return; }
-      this.dm = setInterval(() => this.setState(s => s.dhold ? null : { di: (s.di + 1) % 4 }), 6000);
       this.tm = setInterval(() => this.setState(s => { if (s.hold) return null; const t = s.t + 1 / 28; return t >= 1 ? { t: 0, i: (s.i + 1) % 6 } : { t }; }), 250);
     };
     this.apply();
