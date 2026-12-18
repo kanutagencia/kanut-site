@@ -306,7 +306,7 @@ h2{font-size:22px!important}
 .herocta+div>div>span:first-child{font-size:24px!important}
 }
 @media (max-width:700px){#clientes>div:first-child{justify-content:center!important;text-align:center}#clientes>div:first-child span:last-child{font-size:11px!important}}
-@media (max-width:700px){.clichip img.sab{height:62px!important}.clichip img.ami{height:44px!important}.clichip img.mlv{height:34px!important}.clichip img.nxb{height:34px!important}.clichip img.cbm{height:32px!important}.clichip:last-child{grid-column:span 2}}
+@media (max-width:700px){.clichip img.sab{height:62px!important}.clichip img.ami{height:44px!important}.clichip img.mlv{height:34px!important}.clichip img.nxb{height:34px!important}.clichip img.cbm{height:24px!important}.clichip img.mais{height:34px!important}}
 .mksl,.mkph,.mkfx,.mkc,.mkci,.mktx{box-sizing:border-box}
 @media (max-width:700px){
 .svm{display:none!important}
@@ -363,7 +363,7 @@ h2{font-size:22px!important}
 @media (max-width:700px){#quem-somos h2{font-size:26px!important}#quem-somos p{font-size:15px!important}#quem-somos h2 span{font-size:inherit!important}}
 .hstats>div>span:first-child{white-space:nowrap}.hstats>div>span:last-child{font-size:13px!important;line-height:1.35}.hstats>div{flex:0 0 auto}.hstats>div>span:first-child{font-size:clamp(18px,1.6vw,24px)!important}.hstats>div>span:last-child{max-width:8.5em}@media (max-width:1180px){.hstats{flex-wrap:wrap!important;row-gap:16px}}
 @media (max-width:700px){.hstats{flex-wrap:wrap!important}.hstats>div>span:last-child{max-width:none!important}.hstats>div>span:first-child{font-size:26px!important}}
-@media (min-width:701px){.cligrid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px!important;gap:12px!important}.clichip{justify-content:center}}
+@media (min-width:701px){.cligrid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));max-width:1200px!important;gap:12px!important}.clichip{justify-content:center;padding:0 12px!important}.clichip img{max-width:100%!important;object-fit:contain}.clichip span{font-size:clamp(12px,1.25vw,17px)!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </helmet>
@@ -819,7 +819,8 @@ class Component extends DCLogic {
         { t: 'American Import Auto Services', logo: '../assets/4759e975f35af223a6aa5e8a32099e40.webp', chipBg: '#0E1424', ih: '56px', pad: '0 10px', cls: 'ami', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#C8102E' },
         { t: 'Mercado Livre', logo: '../assets/a2574adc955720238bf87eff838d6bf5.webp', chipBg: '#FFE600', ih: '42px', pad: '0 12px', cls: 'mlv', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#FFE600' },
         { t: 'NX Boats', logo: '../assets/f5fd872458ba9abec870a5c3b13867c2.webp', chipBg: '#FFFFFF', ih: '40px', pad: '0 14px', cls: 'nxb', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#FFFFFF' },
-        { t: 'Casa Beira Mar', logo: '../assets/e5c506c5294b343744054452597002f8.webp', chipBg: '#037D95', ih: '36px', pad: '0 16px', cls: 'cbm', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#037D95' }
+        { t: 'Casa Beira Mar', logo: '../assets/e5c506c5294b343744054452597002f8.webp', chipBg: '#037D95', ih: '36px', pad: '0 16px', cls: 'cbm', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#037D95' },
+        { t: 'Mais 128 empresas atendidas', logo: '../assets/93719b6efbee4c803867c254eb42f520.webp', chipBg: 'linear-gradient(135deg, rgba(255,107,53,.18), rgba(0,76,151,.25))', ih: '40px', pad: '0 16px', cls: 'mais', f: "'Manrope', sans-serif", w: 700, ls: '0', st: 'normal', bg: '#FF6B35' }
       ].map((c, k) => ({ ...c, isLogo: !!c.logo, noLogo: !c.logo, withText: !!c.withText, ih: c.ih || '30px', pad: c.pad || '0 16px', cls: c.cls || '', chip: c.chipBg || (c.logo ? '#FFFFFF' : 'linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02))'), dl: (k * 0.5).toFixed(1) + 's' })),
       band: [0, 1].flatMap(() => ['TRÁFEGO PAGO', 'SOCIAL MEDIA', 'SITES E LANDING PAGES', 'BRANDING', 'AUTOMAÇÃO', 'TREINAMENTOS']),
       onMove: e => { if (this.mq && this.mq.matches) return; const x = e.clientX, y = e.clientY; if (this.mr) return; this.mr = requestAnimationFrame(() => { this.mr = 0; this.setState({ cx: x, cy: y, mx: x / window.innerWidth * 2 - 1, my: y / window.innerHeight * 2 - 1 }); }); },
